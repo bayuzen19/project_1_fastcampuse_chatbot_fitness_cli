@@ -1,0 +1,4 @@
+.env
+workouts
+*__pycache__*
+*.log
